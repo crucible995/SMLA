@@ -1,0 +1,66 @@
+.app-idle-background {
+  color: white;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 80vw;
+  height: 84vw;
+  min-height: 50%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  opacity: 1;
+  box-shadow: 0 0 6px 1px cyan, 1px 1px 8px -2px deeppink;
+}
+
+.xyz-animation {
+  animation-name: rotate, radius-juggle, opacity-juggle;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-duration: 15s;
+}
+
+.xyz-a {
+  animation-duration: 12s;
+}
+
+.xyz-b {
+  animation-duration: 6s;
+}
+
+.xyz-c {
+  animation-duration: 30s;
+}
+
+@keyframes opacity-juggle {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  50% {
+    transform: translate(-50%, -50%) rotate(180deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes radius-juggle {
+  from {
+    border-radius: 50%;
+  }
+  to {
+    border-radius: 48%;
+  }
+}

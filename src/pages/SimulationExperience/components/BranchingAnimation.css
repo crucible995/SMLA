@@ -1,0 +1,16 @@
+.branching-animation-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  row-gap: 10px;
+  place-items: center;
+  width: 600px;
+  background: black;
+  padding: 100px 0;
+  color: ghostwhite;
+}
+
+.branching-animation-container > svg {
+  height: 40px;
+  border-radius: 20px;
+  filter: grayscale(1) brightness(0.9);
+}

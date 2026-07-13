@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "deployment_id": "deploy-04704225-4270-4475-b225-146d4bda672e",
+    "completed_at": "2025-08-06T17:45:45.208820",
+    "event_type": "simulation_complete"
+  },
+  "completion_data": {
+    "deployment_id": "deploy-04704225-4270-4475-b225-146d4bda672e",
+    "event_type": "simulation_complete",
+    "timestamp": "2025-08-06T17:45:45.071037",
+    "total_turns": 6,
+    "status": "completed"
+  }
+}

@@ -1,0 +1,9 @@
+.canvas-container {
+  filter: blur(20px);
+  transition: filter 1.2s ease-out, opacity 0.8s ease-in-out;
+}
+
+.canvas-container.visible {
+  opacity: 1 !important;
+  filter: blur(0px);
+}

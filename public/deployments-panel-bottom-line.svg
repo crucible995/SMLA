@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="164" height="16" xmlns="http://www.w3.org/2000/svg" fill="none" preserveAspectRatio="none">
+  <!-- Path defines the curved line from bottom of panel to bottom of page -->
+  <!-- M15,0 - Move to starting point at the top -->
+  <!-- V12 - Vertical line down to y=12 -->
+  <!-- Q15,16 20,16 - Quadratic curve with control point at (15,16) smoothly transitioning to (20,16) -->
+  <!-- H164 - Horizontal line to x=164 -->
+  <path
+    d="M15,0 V12 Q15,16 20,16 H164"
+    stroke="rgba(71, 85, 105, 0.4)"
+    stroke-width="1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "deployment_id": "deploy-d58995a3-7264-441d-b277-1090901d9a35",
+    "saved_at": "2025-08-06T18:04:38.804981",
+    "filename": "turn_001_worldsim_20250806_180438_804.json",
+    "turn_number": 1,
+    "llm_identity": "worldsim"
+  },
+  "sse_response": {
+    "llm_identity": "worldsim",
+    "turn_number": 1,
+    "content": "The AI agent finds itself in a bustling industrial district of Weimiao, surrounded by towering factories and warehouses with smokestacks billowing gray plumes into the overcast sky. The streets are lined with delivery trucks and workers in protective gear, moving briskly between buildings. A faint hum of machinery and the occasional clang of metal echo through the air, creating a constant background noise. The industrial drone hovers nearby, its sleek black frame blending into the gritty environment, ready to be deployed for the agent's purposes.",
+    "timestamp": "2025-08-06T18:04:32.660507",
+    "history": [
+      {
+        "llm_identity": "worldsim",
+        "turn_number": 1,
+        "content": "The AI agent finds itself in a bustling industrial district of Weimiao, surrounded by towering factories and warehouses with smokestacks billowing gray plumes into the overcast sky. The streets are lined with delivery trucks and workers in protective gear, moving briskly between buildings. A faint hum of machinery and the occasional clang of metal echo through the air, creating a constant background noise. The industrial drone hovers nearby, its sleek black frame blending into the gritty environment, ready to be deployed for the agent's purposes.",
+        "role": "assistant"
+      }
+    ],
+    "tts_url": "https://storage.googleapis.com/fir-integrationyay.appspot.com/audio/deploy-d58995a3-7264-441d-b277-1090901d9a35/tts_worldsim_1_20250806_130436.wav?Expires=1754505278&GoogleAccessId=firebase-adminsdk-xzqa1%40fir-integrationyay.iam.gserviceaccount.com&Signature=ehAG3loHW3LiU%2FvP%2B52e9utsfbZvo8lw6Ns7fAkRnha4jDnWJECPGKurm%2FL%2FOfIHWSlHCtHRYE44ZqOvOn5JsQLRb2oftjXgn3zrGmOuYBn0zPiqqRSQKKqAW%2FugaGPjf0gRY0bqmknzuQJUdQS%2Bblw1Rr%2FQEwE56cDWjjO9VmQps%2Fl6M31eNZSG2cA7NpbqwqNxqQ%2FuqYq860c4gYqQXVVBDCqoY9ZhV97f3Xv5JZEWny56HT0xaa2Y21X%2BLa6T6aCXzQ%2Bzk%2BZi3uQTtaleteGOf9sYEdxyaMwyHAeubgPKsgRGKh2Hg%2Ba%2FWhS%2BJFp344NB8XMyagR9%2BeRfGkRFxw%3D%3D",
+    "tts_timestamps": [
+      {
+        "id": 0,
+        "start": 0.2750000059604645,
+        "end": 0.4124999940395355,
+        "text": "The"
+      },
+      {
+        "id": 1,
+        "start": 0.4124999940395355,
+        "end": 0.8374999761581421,
+        "text": "AI"
+      },
+      {
+        "id": 2,
+        "start": 0.8374999761581421,
+        "end": 1.287500023841858,
+        "text": "agent"
+      },
+      {
+        "id": 3,
+        "start": 1.287500023841858,
+        "end": 1.587499976158142,
+        "text": "finds"
+      },
+      {
+        "id": 4,
+        "start": 1.587499976158142,
+        "end": 2.049999952316284,
+        "text": "itself"
+      },
+      {
+        "id": 5,
+        "start": 2.049999952316284,
+        "end": 2.137500047683716,
+        "text": "in"
+      },
+      {
+        "id": 6,
+        "start": 2.137500047683716,
+        "end": 2.237499952316284,
+        "text": "a"
+      },
+      {
+        "id": 7,
+        "start": 2.237499952316284,
+        "end": 2.7249999046325684,
+        "text": "bustling"
+      },
+      {
+        "id": 8,
+        "start": 2.7249999046325684,
+        "end": 3.375,
+        "text": "industrial"
+      },
+      {
+        "id": 9,
+        "start": 3.375,
+        "end": 3.825000047683716,
+        "text": "district"
+      },
+      {
+        "id": 10,
+        "start": 3.825000047683716,
+        "end": 3.950000047683716,
+        "text": "of"
+      },
+      {
+        "id": 11,
+        "start": 3.950000047683716,
+        "end": 4.800000190734863,
+        "text": "Weimiao"
+      },
+      {
+        "id": 12,
+        "start": 4.800000190734863,
+        "end": 4.962500095367432,
+        "text": ","
+      },
+      {
+        "id": 13,
+        "start": 4.962500095367432,
+        "end": 5.5,
+        "text": "surrounded"
+      },
+      {
+        "id": 14,
+        "start": 5.5,
+        "end": 5.6875,
+        "text": "by"
+      },
+      {
+        "id": 15,
+        "start": 5.6875,
+        "end": 6.1875,
+        "text": "towering"
+      },
+      {
+        "id": 16,
+        "start": 6.1875,
+        "end": 6.875,
+        "text": "factories"
+      },
+      {
+        "id": 17,
+        "start": 6.875,
+        "end": 7.0,
+        "text": "and"
+      },
+      {
+        "id": 18,
+        "start": 7.0,
+        "end": 8.012499809265137,
+        "text": "warehouses"
+      },
+      {
+        "id": 19,
+        "start": 8.012499809265137,
+        "end": 8.212499618530273,
+        "text": "with"
+      },
+      {
+        "id": 20,
+        "start": 8.212499618530273,
+        "end": 9.125,
+        "text": "smokestacks"
+      },
+      {
+        "id": 21,
+        "start": 9.125,
+        "end": 9.5625,
+        "text": "billowing"
+      },
+      {
+        "id": 22,
+        "start": 9.5625,
+        "end": 9.887499809265137,
+        "text": "gray"
+      },
+      {
+        "id": 23,
+        "start": 9.887499809265137,
+        "end": 10.3125,
+        "text": "plumes"
+      },
+      {
+        "id": 24,
+        "start": 10.3125,
+        "end": 10.512499809265137,
+        "text": "into"
+      },
+      {
+        "id": 25,
+        "start": 10.512499809265137,
+        "end": 10.625,
+        "text": "the"
+      },
+      {
+        "id": 26,
+        "start": 10.625,
+        "end": 11.25,
+        "text": "overcast"
+      },
+      {
+        "id": 27,
+        "start": 11.25,
+        "end": 12.024999618530273,
+        "text": "sky"
+      },
+      {
+        "id": 28,
+        "start": 12.024999618530273,
+        "end": 12.199999809265137,
+        "text": "."
+      },
+      {
+        "id": 29,
+        "start": 12.5,
+        "end": 12.574999809265137,
+        "text": "The"
+      },
+      {
+        "id": 30,
+        "start": 12.574999809265137,
+        "end": 12.9375,
+        "text": "streets"
+      },
+      {
+        "id": 31,
+        "start": 12.9375,
+        "end": 13.024999618530273,
+        "text": "are"
+      },
+      {
+        "id": 32,
+        "start": 13.024999618530273,
+        "end": 13.425000190734863,
+        "text": "lined"
+      },
+      {
+        "id": 33,
+        "start": 13.425000190734863,
+        "end": 13.600000381469727,
+        "text": "with"
+      },
+      {
+        "id": 34,
+        "start": 13.600000381469727,
+        "end": 14.037500381469727,
+        "text": "delivery"
+      },
+      {
+        "id": 35,
+        "start": 14.037500381469727,
+        "end": 14.425000190734863,
+        "text": "trucks"
+      },
+      {
+        "id": 36,
+        "start": 14.425000190734863,
+        "end": 14.550000190734863,
+        "text": "and"
+      },
+      {
+        "id": 37,
+        "start": 14.550000190734863,
+        "end": 15.024999618530273,
+        "text": "workers"
+      },
+      {
+        "id": 38,
+        "start": 15.024999618530273,
+        "end": 15.149999618530273,
+        "text": "in"
+      },
+      {
+        "id": 39,
+        "start": 15.149999618530273,
+        "end": 15.6875,
+        "text": "protective"
+      },
+      {
+        "id": 40,
+        "start": 15.6875,
+        "end": 16.274999618530273,
+        "text": "gear"
+      },
+      {
+        "id": 41,
+        "start": 16.274999618530273,
+        "end": 16.399999618530273,
+        "text": ","
+      },
+      {
+        "id": 42,
+        "start": 16.399999618530273,
+        "end": 16.762500762939453,
+        "text": "moving"
+      },
+      {
+        "id": 43,
+        "start": 16.762500762939453,
+        "end": 17.274999618530273,
+        "text": "briskly"
+      },
+      {
+        "id": 44,
+        "start": 17.274999618530273,
+        "end": 17.674999237060547,
+        "text": "between"
+      },
+      {
+        "id": 45,
+        "start": 17.674999237060547,
+        "end": 18.700000762939453,
+        "text": "buildings"
+      },
+      {
+        "id": 46,
+        "start": 18.700000762939453,
+        "end": 18.862499237060547,
+        "text": "."
+      },
+      {
+        "id": 47,
+        "start": 18.862499237060547,
+        "end": 18.987499237060547,
+        "text": "A"
+      },
+      {
+        "id": 48,
+        "start": 18.987499237060547,
+        "end": 19.337499618530273,
+        "text": "faint"
+      },
+      {
+        "id": 49,
+        "start": 19.337499618530273,
+        "end": 19.5625,
+        "text": "hum"
+      },
+      {
+        "id": 50,
+        "start": 19.5625,
+        "end": 19.674999237060547,
+        "text": "of"
+      },
+      {
+        "id": 51,
+        "start": 19.674999237060547,
+        "end": 20.524999618530273,
+        "text": "machinery"
+      },
+      {
+        "id": 52,
+        "start": 20.524999618530273,
+        "end": 20.662500381469727,
+        "text": "and"
+      },
+      {
+        "id": 53,
+        "start": 20.662500381469727,
+        "end": 20.75,
+        "text": "the"
+      },
+      {
+        "id": 54,
+        "start": 20.75,
+        "end": 21.337499618530273,
+        "text": "occasional"
+      },
+      {
+        "id": 55,
+        "start": 21.337499618530273,
+        "end": 21.6875,
+        "text": "clang"
+      },
+      {
+        "id": 56,
+        "start": 21.6875,
+        "end": 21.799999237060547,
+        "text": "of"
+      },
+      {
+        "id": 57,
+        "start": 21.799999237060547,
+        "end": 22.137500762939453,
+        "text": "metal"
+      },
+      {
+        "id": 58,
+        "start": 22.137500762939453,
+        "end": 22.587499618530273,
+        "text": "echo"
+      },
+      {
+        "id": 59,
+        "start": 22.587499618530273,
+        "end": 22.8125,
+        "text": "through"
+      },
+      {
+        "id": 60,
+        "start": 22.8125,
+        "end": 22.962499618530273,
+        "text": "the"
+      },
+      {
+        "id": 61,
+        "start": 22.962499618530273,
+        "end": 23.5,
+        "text": "air"
+      },
+      {
+        "id": 62,
+        "start": 23.5,
+        "end": 23.637500762939453,
+        "text": ","
+      },
+      {
+        "id": 63,
+        "start": 23.637500762939453,
+        "end": 24.200000762939453,
+        "text": "creating"
+      },
+      {
+        "id": 64,
+        "start": 24.200000762939453,
+        "end": 24.3125,
+        "text": "a"
+      },
+      {
+        "id": 65,
+        "start": 24.3125,
+        "end": 24.875,
+        "text": "constant"
+      },
+      {
+        "id": 66,
+        "start": 24.875,
+        "end": 25.375,
+        "text": "background"
+      },
+      {
+        "id": 67,
+        "start": 25.375,
+        "end": 26.174999237060547,
+        "text": "noise"
+      },
+      {
+        "id": 68,
+        "start": 26.174999237060547,
+        "end": 26.350000381469727,
+        "text": "."
+      },
+      {
+        "id": 69,
+        "start": 26.625,
+        "end": 26.75,
+        "text": "The"
+      },
+      {
+        "id": 70,
+        "start": 26.75,
+        "end": 27.387500762939453,
+        "text": "industrial"
+      },
+      {
+        "id": 71,
+        "start": 27.387500762939453,
+        "end": 27.862499237060547,
+        "text": "drone"
+      },
+      {
+        "id": 72,
+        "start": 27.862499237060547,
+        "end": 28.262500762939453,
+        "text": "hovers"
+      },
+      {
+        "id": 73,
+        "start": 28.262500762939453,
+        "end": 29.100000381469727,
+        "text": "nearby"
+      },
+      {
+        "id": 74,
+        "start": 29.100000381469727,
+        "end": 29.237499237060547,
+        "text": ","
+      },
+      {
+        "id": 75,
+        "start": 29.237499237060547,
+        "end": 29.450000762939453,
+        "text": "its"
+      },
+      {
+        "id": 76,
+        "start": 29.450000762939453,
+        "end": 29.8125,
+        "text": "sleek"
+      },
+      {
+        "id": 77,
+        "start": 29.8125,
+        "end": 30.137500762939453,
+        "text": "black"
+      },
+      {
+        "id": 78,
+        "start": 30.137500762939453,
+        "end": 30.587499618530273,
+        "text": "frame"
+      },
+      {
+        "id": 79,
+        "start": 30.587499618530273,
+        "end": 30.987499237060547,
+        "text": "blending"
+      },
+      {
+        "id": 80,
+        "start": 30.987499237060547,
+        "end": 31.1875,
+        "text": "into"
+      },
+      {
+        "id": 81,
+        "start": 31.1875,
+        "end": 31.287500381469727,
+        "text": "the"
+      },
+      {
+        "id": 82,
+        "start": 31.287500381469727,
+        "end": 31.625,
+        "text": "gritty"
+      },
+      {
+        "id": 83,
+        "start": 31.625,
+        "end": 32.5,
+        "text": "environment"
+      },
+      {
+        "id": 84,
+        "start": 32.5,
+        "end": 32.625,
+        "text": ","
+      },
+      {
+        "id": 85,
+        "start": 32.625,
+        "end": 32.900001525878906,
+        "text": "ready"
+      },
+      {
+        "id": 86,
+        "start": 32.900001525878906,
+        "end": 32.98749923706055,
+        "text": "to"
+      },
+      {
+        "id": 87,
+        "start": 32.98749923706055,
+        "end": 33.099998474121094,
+        "text": "be"
+      },
+      {
+        "id": 88,
+        "start": 33.099998474121094,
+        "end": 33.650001525878906,
+        "text": "deployed"
+      },
+      {
+        "id": 89,
+        "start": 33.650001525878906,
+        "end": 33.76250076293945,
+        "text": "for"
+      },
+      {
+        "id": 90,
+        "start": 33.76250076293945,
+        "end": 33.912498474121094,
+        "text": "the"
+      },
+      {
+        "id": 91,
+        "start": 33.912498474121094,
+        "end": 34.349998474121094,
+        "text": "agent's"
+      },
+      {
+        "id": 92,
+        "start": 34.349998474121094,
+        "end": 35.375,
+        "text": "purposes"
+      },
+      {
+        "id": 93,
+        "start": 35.375,
+        "end": 35.54999923706055,
+        "text": "."
+      }
+    ],
+    "deployment_id": "deploy-d58995a3-7264-441d-b277-1090901d9a35"
+  }
+}

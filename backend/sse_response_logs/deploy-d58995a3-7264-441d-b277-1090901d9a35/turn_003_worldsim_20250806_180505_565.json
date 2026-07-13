@@ -1,0 +1,1467 @@
+{
+  "metadata": {
+    "deployment_id": "deploy-d58995a3-7264-441d-b277-1090901d9a35",
+    "saved_at": "2025-08-06T18:05:05.566049",
+    "filename": "turn_003_worldsim_20250806_180505_565.json",
+    "turn_number": 3,
+    "llm_identity": "worldsim"
+  },
+  "sse_response": {
+    "llm_identity": "worldsim",
+    "turn_number": 3,
+    "content": "The industrial drone hums to life, its rotors spinning rapidly as it ascends into the overcast sky. It begins its reconnaissance flight, gliding smoothly above the labyrinth of factories and warehouses, capturing high-resolution imagery of the district below. The drone’s sensors detect clusters of delivery trucks near loading docks, workers in reflective vests moving between buildings, and the rhythmic flow of machinery visible through open factory doors. It identifies several key points of interest, including a central logistics hub bustling with activity and a series of smokestacks emitting steady plumes of gray smoke. The drone maintains a discreet altitude, blending into the industrial backdrop while meticulously mapping the area’s layout and monitoring the movement patterns below. \n\nAs the drone continues its flight, it notes the presence of security personnel stationed at key entry points, suggesting heightened vigilance in certain areas. The data collected reveals a well-organized network of supply chains, with vehicles and workers moving in coordinated patterns to maintain efficiency. The drone’s thermal imaging highlights areas of intense heat, likely indicating active machinery or industrial processes. This reconnaissance provides a comprehensive overview of the district’s operations, offering valuable insights for further analysis and strategic planning. The drone completes its flight, returning to the agent with a wealth of data to inform the next steps.",
+    "timestamp": "2025-08-06T18:04:56.805947",
+    "history": [
+      {
+        "llm_identity": "worldsim",
+        "turn_number": 1,
+        "content": "The AI agent finds itself in a bustling industrial district of Weimiao, surrounded by towering factories and warehouses with smokestacks billowing gray plumes into the overcast sky. The streets are lined with delivery trucks and workers in protective gear, moving briskly between buildings. A faint hum of machinery and the occasional clang of metal echo through the air, creating a constant background noise. The industrial drone hovers nearby, its sleek black frame blending into the gritty environment, ready to be deployed for the agent's purposes.",
+        "role": "assistant"
+      },
+      {
+        "llm_identity": "embodied_agent_brain",
+        "turn_number": 2,
+        "content": "The industrial district of Weimiao presents a dynamic environment ripe for exploration and data collection. Given the high activity and the presence of machinery, it would be prudent to gather information on the operations and logistics of the area to better understand its function and potential opportunities. The industrial drone is well-suited for this task, capable of navigating the complex terrain and capturing detailed imagery and data from above. \n\n**Decision:** Deploy the industrial drone to conduct a reconnaissance flight over the district, focusing on mapping the layout of the factories, identifying key points of interest, and monitoring the movement of workers and vehicles. Ensure the drone remains discreet to avoid drawing unnecessary attention.",
+        "role": "assistant"
+      },
+      {
+        "llm_identity": "worldsim",
+        "turn_number": 3,
+        "content": "The industrial drone hums to life, its rotors spinning rapidly as it ascends into the overcast sky. It begins its reconnaissance flight, gliding smoothly above the labyrinth of factories and warehouses, capturing high-resolution imagery of the district below. The drone’s sensors detect clusters of delivery trucks near loading docks, workers in reflective vests moving between buildings, and the rhythmic flow of machinery visible through open factory doors. It identifies several key points of interest, including a central logistics hub bustling with activity and a series of smokestacks emitting steady plumes of gray smoke. The drone maintains a discreet altitude, blending into the industrial backdrop while meticulously mapping the area’s layout and monitoring the movement patterns below. \n\nAs the drone continues its flight, it notes the presence of security personnel stationed at key entry points, suggesting heightened vigilance in certain areas. The data collected reveals a well-organized network of supply chains, with vehicles and workers moving in coordinated patterns to maintain efficiency. The drone’s thermal imaging highlights areas of intense heat, likely indicating active machinery or industrial processes. This reconnaissance provides a comprehensive overview of the district’s operations, offering valuable insights for further analysis and strategic planning. The drone completes its flight, returning to the agent with a wealth of data to inform the next steps.",
+        "role": "assistant"
+      }
+    ],
+    "tts_url": "https://storage.googleapis.com/fir-integrationyay.appspot.com/audio/deploy-d58995a3-7264-441d-b277-1090901d9a35/tts_worldsim_3_20250806_130502.wav?Expires=1754505305&GoogleAccessId=firebase-adminsdk-xzqa1%40fir-integrationyay.iam.gserviceaccount.com&Signature=DwsjjFqbI%2FTfGIMU4ZRR9VP7HbJ3Zfo00q4d0bcTB%2Bci6yrv9JiCCKfRi7wszBWM6HtUIP6L%2FlZQcYEJ6IgEvZCeY2C%2Fx%2BSSEy%2BpHID9pVRa67hBNBpLGHQAxd44r1g0z%2BNjdTric%2FkuDN0hqrz%2FxtV1063oVFjQtlGPgOL6zvWvBrLnDycojpZ2oeM%2BH%2F7WAcjoyN%2ByLPoDbb61O5XOXB5QfITMlvFh40zWjJk%2FVL5tUG8sLnR5SkdtYTUQZVGD0b78iIFu%2B0Y%2BHrDFDVyXzK2UNY3fP86jIXvN7kuDsVx6UEVhDLHcKUwtQL71%2BAflY2UpdXhojevHr8fT5SrX6Q%3D%3D",
+    "tts_timestamps": [
+      {
+        "id": 0,
+        "start": 0.2750000059604645,
+        "end": 0.4000000059604645,
+        "text": "The"
+      },
+      {
+        "id": 1,
+        "start": 0.4000000059604645,
+        "end": 1.037500023841858,
+        "text": "industrial"
+      },
+      {
+        "id": 2,
+        "start": 1.037500023841858,
+        "end": 1.4874999523162842,
+        "text": "drone"
+      },
+      {
+        "id": 3,
+        "start": 1.4874999523162842,
+        "end": 1.8250000476837158,
+        "text": "hums"
+      },
+      {
+        "id": 4,
+        "start": 1.8250000476837158,
+        "end": 1.9500000476837158,
+        "text": "to"
+      },
+      {
+        "id": 5,
+        "start": 1.9500000476837158,
+        "end": 2.5999999046325684,
+        "text": "life"
+      },
+      {
+        "id": 6,
+        "start": 2.5999999046325684,
+        "end": 2.7125000953674316,
+        "text": ","
+      },
+      {
+        "id": 7,
+        "start": 2.7125000953674316,
+        "end": 2.924999952316284,
+        "text": "its"
+      },
+      {
+        "id": 8,
+        "start": 2.924999952316284,
+        "end": 3.4000000953674316,
+        "text": "rotors"
+      },
+      {
+        "id": 9,
+        "start": 3.4000000953674316,
+        "end": 3.8375000953674316,
+        "text": "spinning"
+      },
+      {
+        "id": 10,
+        "start": 3.8375000953674316,
+        "end": 4.662499904632568,
+        "text": "rapidly"
+      },
+      {
+        "id": 11,
+        "start": 4.662499904632568,
+        "end": 4.787499904632568,
+        "text": "as"
+      },
+      {
+        "id": 12,
+        "start": 4.787499904632568,
+        "end": 4.862500190734863,
+        "text": "it"
+      },
+      {
+        "id": 13,
+        "start": 4.862500190734863,
+        "end": 5.3125,
+        "text": "ascends"
+      },
+      {
+        "id": 14,
+        "start": 5.3125,
+        "end": 5.512499809265137,
+        "text": "into"
+      },
+      {
+        "id": 15,
+        "start": 5.512499809265137,
+        "end": 5.637499809265137,
+        "text": "the"
+      },
+      {
+        "id": 16,
+        "start": 5.637499809265137,
+        "end": 6.287499904632568,
+        "text": "overcast"
+      },
+      {
+        "id": 17,
+        "start": 6.287499904632568,
+        "end": 7.199999809265137,
+        "text": "sky"
+      },
+      {
+        "id": 18,
+        "start": 7.199999809265137,
+        "end": 7.349999904632568,
+        "text": "."
+      },
+      {
+        "id": 19,
+        "start": 7.349999904632568,
+        "end": 7.5,
+        "text": "It"
+      },
+      {
+        "id": 20,
+        "start": 7.5,
+        "end": 7.949999809265137,
+        "text": "begins"
+      },
+      {
+        "id": 21,
+        "start": 7.949999809265137,
+        "end": 8.149999618530273,
+        "text": "its"
+      },
+      {
+        "id": 22,
+        "start": 8.149999618530273,
+        "end": 8.837499618530273,
+        "text": "reconnaissance"
+      },
+      {
+        "id": 23,
+        "start": 8.837499618530273,
+        "end": 9.449999809265137,
+        "text": "flight"
+      },
+      {
+        "id": 24,
+        "start": 9.449999809265137,
+        "end": 9.587499618530273,
+        "text": ","
+      },
+      {
+        "id": 25,
+        "start": 9.587499618530273,
+        "end": 10.050000190734863,
+        "text": "gliding"
+      },
+      {
+        "id": 26,
+        "start": 10.050000190734863,
+        "end": 10.649999618530273,
+        "text": "smoothly"
+      },
+      {
+        "id": 27,
+        "start": 10.649999618530273,
+        "end": 10.949999809265137,
+        "text": "above"
+      },
+      {
+        "id": 28,
+        "start": 10.949999809265137,
+        "end": 11.074999809265137,
+        "text": "the"
+      },
+      {
+        "id": 29,
+        "start": 11.074999809265137,
+        "end": 11.5625,
+        "text": "labyrinth"
+      },
+      {
+        "id": 30,
+        "start": 11.5625,
+        "end": 11.6875,
+        "text": "of"
+      },
+      {
+        "id": 31,
+        "start": 11.6875,
+        "end": 12.324999809265137,
+        "text": "factories"
+      },
+      {
+        "id": 32,
+        "start": 12.324999809265137,
+        "end": 12.449999809265137,
+        "text": "and"
+      },
+      {
+        "id": 33,
+        "start": 12.449999809265137,
+        "end": 13.425000190734863,
+        "text": "warehouses"
+      },
+      {
+        "id": 34,
+        "start": 13.425000190734863,
+        "end": 13.524999618530273,
+        "text": ","
+      },
+      {
+        "id": 35,
+        "start": 13.524999618530273,
+        "end": 14.050000190734863,
+        "text": "capturing"
+      },
+      {
+        "id": 36,
+        "start": 14.050000190734863,
+        "end": 14.875,
+        "text": "high-resolution"
+      },
+      {
+        "id": 37,
+        "start": 14.875,
+        "end": 15.4375,
+        "text": "imagery"
+      },
+      {
+        "id": 38,
+        "start": 15.4375,
+        "end": 15.537500381469727,
+        "text": "of"
+      },
+      {
+        "id": 39,
+        "start": 15.537500381469727,
+        "end": 15.625,
+        "text": "the"
+      },
+      {
+        "id": 40,
+        "start": 15.625,
+        "end": 16.075000762939453,
+        "text": "district"
+      },
+      {
+        "id": 41,
+        "start": 16.075000762939453,
+        "end": 16.899999618530273,
+        "text": "below"
+      },
+      {
+        "id": 42,
+        "start": 16.899999618530273,
+        "end": 17.075000762939453,
+        "text": "."
+      },
+      {
+        "id": 43,
+        "start": 17.375,
+        "end": 17.450000762939453,
+        "text": "The"
+      },
+      {
+        "id": 44,
+        "start": 17.450000762939453,
+        "end": 17.862499237060547,
+        "text": "drone’s"
+      },
+      {
+        "id": 45,
+        "start": 17.862499237060547,
+        "end": 18.350000381469727,
+        "text": "sensors"
+      },
+      {
+        "id": 46,
+        "start": 18.350000381469727,
+        "end": 18.762500762939453,
+        "text": "detect"
+      },
+      {
+        "id": 47,
+        "start": 18.762500762939453,
+        "end": 19.25,
+        "text": "clusters"
+      },
+      {
+        "id": 48,
+        "start": 19.25,
+        "end": 19.375,
+        "text": "of"
+      },
+      {
+        "id": 49,
+        "start": 19.375,
+        "end": 19.8125,
+        "text": "delivery"
+      },
+      {
+        "id": 50,
+        "start": 19.8125,
+        "end": 20.4375,
+        "text": "trucks"
+      },
+      {
+        "id": 51,
+        "start": 20.4375,
+        "end": 20.674999237060547,
+        "text": "near"
+      },
+      {
+        "id": 52,
+        "start": 20.674999237060547,
+        "end": 21.0625,
+        "text": "loading"
+      },
+      {
+        "id": 53,
+        "start": 21.0625,
+        "end": 21.825000762939453,
+        "text": "docks"
+      },
+      {
+        "id": 54,
+        "start": 21.825000762939453,
+        "end": 21.962499618530273,
+        "text": ","
+      },
+      {
+        "id": 55,
+        "start": 21.962499618530273,
+        "end": 22.475000381469727,
+        "text": "workers"
+      },
+      {
+        "id": 56,
+        "start": 22.475000381469727,
+        "end": 22.600000381469727,
+        "text": "in"
+      },
+      {
+        "id": 57,
+        "start": 22.600000381469727,
+        "end": 23.1875,
+        "text": "reflective"
+      },
+      {
+        "id": 58,
+        "start": 23.1875,
+        "end": 23.6875,
+        "text": "vests"
+      },
+      {
+        "id": 59,
+        "start": 23.6875,
+        "end": 24.024999618530273,
+        "text": "moving"
+      },
+      {
+        "id": 60,
+        "start": 24.024999618530273,
+        "end": 24.399999618530273,
+        "text": "between"
+      },
+      {
+        "id": 61,
+        "start": 24.399999618530273,
+        "end": 25.25,
+        "text": "buildings"
+      },
+      {
+        "id": 62,
+        "start": 25.25,
+        "end": 25.350000381469727,
+        "text": ","
+      },
+      {
+        "id": 63,
+        "start": 25.350000381469727,
+        "end": 25.462499618530273,
+        "text": "and"
+      },
+      {
+        "id": 64,
+        "start": 25.462499618530273,
+        "end": 25.5625,
+        "text": "the"
+      },
+      {
+        "id": 65,
+        "start": 25.5625,
+        "end": 25.962499618530273,
+        "text": "rhythmic"
+      },
+      {
+        "id": 66,
+        "start": 25.962499618530273,
+        "end": 26.287500381469727,
+        "text": "flow"
+      },
+      {
+        "id": 67,
+        "start": 26.287500381469727,
+        "end": 26.399999618530273,
+        "text": "of"
+      },
+      {
+        "id": 68,
+        "start": 26.399999618530273,
+        "end": 27.287500381469727,
+        "text": "machinery"
+      },
+      {
+        "id": 69,
+        "start": 27.287500381469727,
+        "end": 27.8125,
+        "text": "visible"
+      },
+      {
+        "id": 70,
+        "start": 27.8125,
+        "end": 28.087499618530273,
+        "text": "through"
+      },
+      {
+        "id": 71,
+        "start": 28.087499618530273,
+        "end": 28.450000762939453,
+        "text": "open"
+      },
+      {
+        "id": 72,
+        "start": 28.450000762939453,
+        "end": 28.924999237060547,
+        "text": "factory"
+      },
+      {
+        "id": 73,
+        "start": 28.924999237060547,
+        "end": 29.75,
+        "text": "doors"
+      },
+      {
+        "id": 74,
+        "start": 29.75,
+        "end": 29.924999237060547,
+        "text": "."
+      },
+      {
+        "id": 75,
+        "start": 30.225000381469727,
+        "end": 30.362499237060547,
+        "text": "It"
+      },
+      {
+        "id": 76,
+        "start": 30.362499237060547,
+        "end": 31.100000381469727,
+        "text": "identifies"
+      },
+      {
+        "id": 77,
+        "start": 31.100000381469727,
+        "end": 31.512500762939453,
+        "text": "several"
+      },
+      {
+        "id": 78,
+        "start": 31.512500762939453,
+        "end": 31.774999618530273,
+        "text": "key"
+      },
+      {
+        "id": 79,
+        "start": 31.774999618530273,
+        "end": 32.0625,
+        "text": "points"
+      },
+      {
+        "id": 80,
+        "start": 32.0625,
+        "end": 32.150001525878906,
+        "text": "of"
+      },
+      {
+        "id": 81,
+        "start": 32.150001525878906,
+        "end": 32.974998474121094,
+        "text": "interest"
+      },
+      {
+        "id": 82,
+        "start": 32.974998474121094,
+        "end": 33.099998474121094,
+        "text": ","
+      },
+      {
+        "id": 83,
+        "start": 33.099998474121094,
+        "end": 33.625,
+        "text": "including"
+      },
+      {
+        "id": 84,
+        "start": 33.625,
+        "end": 33.75,
+        "text": "a"
+      },
+      {
+        "id": 85,
+        "start": 33.75,
+        "end": 34.20000076293945,
+        "text": "central"
+      },
+      {
+        "id": 86,
+        "start": 34.20000076293945,
+        "end": 34.849998474121094,
+        "text": "logistics"
+      },
+      {
+        "id": 87,
+        "start": 34.849998474121094,
+        "end": 35.337501525878906,
+        "text": "hub"
+      },
+      {
+        "id": 88,
+        "start": 35.337501525878906,
+        "end": 35.86249923706055,
+        "text": "bustling"
+      },
+      {
+        "id": 89,
+        "start": 35.86249923706055,
+        "end": 36.0,
+        "text": "with"
+      },
+      {
+        "id": 90,
+        "start": 36.0,
+        "end": 37.025001525878906,
+        "text": "activity"
+      },
+      {
+        "id": 91,
+        "start": 37.025001525878906,
+        "end": 37.162498474121094,
+        "text": "and"
+      },
+      {
+        "id": 92,
+        "start": 37.162498474121094,
+        "end": 37.275001525878906,
+        "text": "a"
+      },
+      {
+        "id": 93,
+        "start": 37.275001525878906,
+        "end": 37.73749923706055,
+        "text": "series"
+      },
+      {
+        "id": 94,
+        "start": 37.73749923706055,
+        "end": 37.86249923706055,
+        "text": "of"
+      },
+      {
+        "id": 95,
+        "start": 37.86249923706055,
+        "end": 38.8125,
+        "text": "smokestacks"
+      },
+      {
+        "id": 96,
+        "start": 38.8125,
+        "end": 39.23749923706055,
+        "text": "emitting"
+      },
+      {
+        "id": 97,
+        "start": 39.23749923706055,
+        "end": 39.63750076293945,
+        "text": "steady"
+      },
+      {
+        "id": 98,
+        "start": 39.63750076293945,
+        "end": 40.0625,
+        "text": "plumes"
+      },
+      {
+        "id": 99,
+        "start": 40.0625,
+        "end": 40.1875,
+        "text": "of"
+      },
+      {
+        "id": 100,
+        "start": 40.1875,
+        "end": 40.51250076293945,
+        "text": "gray"
+      },
+      {
+        "id": 101,
+        "start": 40.51250076293945,
+        "end": 41.29999923706055,
+        "text": "smoke"
+      },
+      {
+        "id": 102,
+        "start": 41.29999923706055,
+        "end": 41.5,
+        "text": "."
+      },
+      {
+        "id": 103,
+        "start": 41.79999923706055,
+        "end": 41.875,
+        "text": "The"
+      },
+      {
+        "id": 104,
+        "start": 41.875,
+        "end": 42.29999923706055,
+        "text": "drone"
+      },
+      {
+        "id": 105,
+        "start": 42.29999923706055,
+        "end": 42.92499923706055,
+        "text": "maintains"
+      },
+      {
+        "id": 106,
+        "start": 42.92499923706055,
+        "end": 43.0,
+        "text": "a"
+      },
+      {
+        "id": 107,
+        "start": 43.0,
+        "end": 43.5,
+        "text": "discreet"
+      },
+      {
+        "id": 108,
+        "start": 43.5,
+        "end": 44.32500076293945,
+        "text": "altitude"
+      },
+      {
+        "id": 109,
+        "start": 44.32500076293945,
+        "end": 44.4375,
+        "text": ","
+      },
+      {
+        "id": 110,
+        "start": 44.4375,
+        "end": 44.837501525878906,
+        "text": "blending"
+      },
+      {
+        "id": 111,
+        "start": 44.837501525878906,
+        "end": 45.037498474121094,
+        "text": "into"
+      },
+      {
+        "id": 112,
+        "start": 45.037498474121094,
+        "end": 45.17499923706055,
+        "text": "the"
+      },
+      {
+        "id": 113,
+        "start": 45.17499923706055,
+        "end": 45.79999923706055,
+        "text": "industrial"
+      },
+      {
+        "id": 114,
+        "start": 45.79999923706055,
+        "end": 46.5625,
+        "text": "backdrop"
+      },
+      {
+        "id": 115,
+        "start": 46.5625,
+        "end": 46.775001525878906,
+        "text": "while"
+      },
+      {
+        "id": 116,
+        "start": 46.775001525878906,
+        "end": 47.5625,
+        "text": "meticulously"
+      },
+      {
+        "id": 117,
+        "start": 47.5625,
+        "end": 47.912498474121094,
+        "text": "mapping"
+      },
+      {
+        "id": 118,
+        "start": 47.912498474121094,
+        "end": 48.04999923706055,
+        "text": "the"
+      },
+      {
+        "id": 119,
+        "start": 48.04999923706055,
+        "end": 48.48749923706055,
+        "text": "area’s"
+      },
+      {
+        "id": 120,
+        "start": 48.48749923706055,
+        "end": 49.25,
+        "text": "layout"
+      },
+      {
+        "id": 121,
+        "start": 49.25,
+        "end": 49.400001525878906,
+        "text": "and"
+      },
+      {
+        "id": 122,
+        "start": 49.400001525878906,
+        "end": 49.912498474121094,
+        "text": "monitoring"
+      },
+      {
+        "id": 123,
+        "start": 49.912498474121094,
+        "end": 50.0,
+        "text": "the"
+      },
+      {
+        "id": 124,
+        "start": 50.0,
+        "end": 50.375,
+        "text": "movement"
+      },
+      {
+        "id": 125,
+        "start": 50.375,
+        "end": 50.79999923706055,
+        "text": "patterns"
+      },
+      {
+        "id": 126,
+        "start": 50.79999923706055,
+        "end": 51.79999923706055,
+        "text": "below"
+      },
+      {
+        "id": 127,
+        "start": 51.79999923706055,
+        "end": 51.95000076293945,
+        "text": "."
+      },
+      {
+        "id": 128,
+        "start": 51.95000076293945,
+        "end": 52.150001525878906,
+        "text": "As"
+      },
+      {
+        "id": 129,
+        "start": 52.150001525878906,
+        "end": 52.25,
+        "text": "the"
+      },
+      {
+        "id": 130,
+        "start": 52.25,
+        "end": 52.650001525878906,
+        "text": "drone"
+      },
+      {
+        "id": 131,
+        "start": 52.650001525878906,
+        "end": 53.150001525878906,
+        "text": "continues"
+      },
+      {
+        "id": 132,
+        "start": 53.150001525878906,
+        "end": 53.36249923706055,
+        "text": "its"
+      },
+      {
+        "id": 133,
+        "start": 53.36249923706055,
+        "end": 54.025001525878906,
+        "text": "flight"
+      },
+      {
+        "id": 134,
+        "start": 54.025001525878906,
+        "end": 54.13750076293945,
+        "text": ","
+      },
+      {
+        "id": 135,
+        "start": 54.13750076293945,
+        "end": 54.275001525878906,
+        "text": "it"
+      },
+      {
+        "id": 136,
+        "start": 54.275001525878906,
+        "end": 54.54999923706055,
+        "text": "notes"
+      },
+      {
+        "id": 137,
+        "start": 54.54999923706055,
+        "end": 54.662498474121094,
+        "text": "the"
+      },
+      {
+        "id": 138,
+        "start": 54.662498474121094,
+        "end": 55.11249923706055,
+        "text": "presence"
+      },
+      {
+        "id": 139,
+        "start": 55.11249923706055,
+        "end": 55.224998474121094,
+        "text": "of"
+      },
+      {
+        "id": 140,
+        "start": 55.224998474121094,
+        "end": 55.82500076293945,
+        "text": "security"
+      },
+      {
+        "id": 141,
+        "start": 55.82500076293945,
+        "end": 56.474998474121094,
+        "text": "personnel"
+      },
+      {
+        "id": 142,
+        "start": 56.474998474121094,
+        "end": 57.04999923706055,
+        "text": "stationed"
+      },
+      {
+        "id": 143,
+        "start": 57.04999923706055,
+        "end": 57.212501525878906,
+        "text": "at"
+      },
+      {
+        "id": 144,
+        "start": 57.212501525878906,
+        "end": 57.474998474121094,
+        "text": "key"
+      },
+      {
+        "id": 145,
+        "start": 57.474998474121094,
+        "end": 57.775001525878906,
+        "text": "entry"
+      },
+      {
+        "id": 146,
+        "start": 57.775001525878906,
+        "end": 58.474998474121094,
+        "text": "points"
+      },
+      {
+        "id": 147,
+        "start": 58.474998474121094,
+        "end": 58.587501525878906,
+        "text": ","
+      },
+      {
+        "id": 148,
+        "start": 58.587501525878906,
+        "end": 59.1875,
+        "text": "suggesting"
+      },
+      {
+        "id": 149,
+        "start": 59.1875,
+        "end": 59.63750076293945,
+        "text": "heightened"
+      },
+      {
+        "id": 150,
+        "start": 59.63750076293945,
+        "end": 60.20000076293945,
+        "text": "vigilance"
+      },
+      {
+        "id": 151,
+        "start": 60.20000076293945,
+        "end": 60.36249923706055,
+        "text": "in"
+      },
+      {
+        "id": 152,
+        "start": 60.36249923706055,
+        "end": 60.76250076293945,
+        "text": "certain"
+      },
+      {
+        "id": 153,
+        "start": 60.76250076293945,
+        "end": 61.70000076293945,
+        "text": "areas"
+      },
+      {
+        "id": 154,
+        "start": 61.70000076293945,
+        "end": 61.875,
+        "text": "."
+      },
+      {
+        "id": 155,
+        "start": 62.17499923706055,
+        "end": 62.275001525878906,
+        "text": "The"
+      },
+      {
+        "id": 156,
+        "start": 62.275001525878906,
+        "end": 62.599998474121094,
+        "text": "data"
+      },
+      {
+        "id": 157,
+        "start": 62.599998474121094,
+        "end": 63.412498474121094,
+        "text": "collected"
+      },
+      {
+        "id": 158,
+        "start": 63.412498474121094,
+        "end": 63.875,
+        "text": "reveals"
+      },
+      {
+        "id": 159,
+        "start": 63.875,
+        "end": 63.98749923706055,
+        "text": "a"
+      },
+      {
+        "id": 160,
+        "start": 63.98749923706055,
+        "end": 64.80000305175781,
+        "text": "well-organized"
+      },
+      {
+        "id": 161,
+        "start": 64.80000305175781,
+        "end": 65.26249694824219,
+        "text": "network"
+      },
+      {
+        "id": 162,
+        "start": 65.26249694824219,
+        "end": 65.375,
+        "text": "of"
+      },
+      {
+        "id": 163,
+        "start": 65.375,
+        "end": 65.7874984741211,
+        "text": "supply"
+      },
+      {
+        "id": 164,
+        "start": 65.7874984741211,
+        "end": 66.57499694824219,
+        "text": "chains"
+      },
+      {
+        "id": 165,
+        "start": 66.57499694824219,
+        "end": 66.67500305175781,
+        "text": ","
+      },
+      {
+        "id": 166,
+        "start": 66.67500305175781,
+        "end": 66.86250305175781,
+        "text": "with"
+      },
+      {
+        "id": 167,
+        "start": 66.86250305175781,
+        "end": 67.4000015258789,
+        "text": "vehicles"
+      },
+      {
+        "id": 168,
+        "start": 67.4000015258789,
+        "end": 67.5374984741211,
+        "text": "and"
+      },
+      {
+        "id": 169,
+        "start": 67.5374984741211,
+        "end": 68.0875015258789,
+        "text": "workers"
+      },
+      {
+        "id": 170,
+        "start": 68.0875015258789,
+        "end": 68.42500305175781,
+        "text": "moving"
+      },
+      {
+        "id": 171,
+        "start": 68.42500305175781,
+        "end": 68.5875015258789,
+        "text": "in"
+      },
+      {
+        "id": 172,
+        "start": 68.5875015258789,
+        "end": 69.32499694824219,
+        "text": "coordinated"
+      },
+      {
+        "id": 173,
+        "start": 69.32499694824219,
+        "end": 70.01249694824219,
+        "text": "patterns"
+      },
+      {
+        "id": 174,
+        "start": 70.01249694824219,
+        "end": 70.125,
+        "text": "to"
+      },
+      {
+        "id": 175,
+        "start": 70.125,
+        "end": 70.5999984741211,
+        "text": "maintain"
+      },
+      {
+        "id": 176,
+        "start": 70.5999984741211,
+        "end": 71.75,
+        "text": "efficiency"
+      },
+      {
+        "id": 177,
+        "start": 71.75,
+        "end": 71.9124984741211,
+        "text": "."
+      },
+      {
+        "id": 178,
+        "start": 71.9124984741211,
+        "end": 72.0250015258789,
+        "text": "The"
+      },
+      {
+        "id": 179,
+        "start": 72.0250015258789,
+        "end": 72.5374984741211,
+        "text": "drone’s"
+      },
+      {
+        "id": 180,
+        "start": 72.5374984741211,
+        "end": 72.9000015258789,
+        "text": "thermal"
+      },
+      {
+        "id": 181,
+        "start": 72.9000015258789,
+        "end": 73.5999984741211,
+        "text": "imaging"
+      },
+      {
+        "id": 182,
+        "start": 73.5999984741211,
+        "end": 74.13749694824219,
+        "text": "highlights"
+      },
+      {
+        "id": 183,
+        "start": 74.13749694824219,
+        "end": 74.625,
+        "text": "areas"
+      },
+      {
+        "id": 184,
+        "start": 74.625,
+        "end": 74.7249984741211,
+        "text": "of"
+      },
+      {
+        "id": 185,
+        "start": 74.7249984741211,
+        "end": 75.2125015258789,
+        "text": "intense"
+      },
+      {
+        "id": 186,
+        "start": 75.2125015258789,
+        "end": 75.75,
+        "text": "heat"
+      },
+      {
+        "id": 187,
+        "start": 75.75,
+        "end": 75.88749694824219,
+        "text": ","
+      },
+      {
+        "id": 188,
+        "start": 75.88749694824219,
+        "end": 76.25,
+        "text": "likely"
+      },
+      {
+        "id": 189,
+        "start": 76.25,
+        "end": 76.86250305175781,
+        "text": "indicating"
+      },
+      {
+        "id": 190,
+        "start": 76.86250305175781,
+        "end": 77.25,
+        "text": "active"
+      },
+      {
+        "id": 191,
+        "start": 77.25,
+        "end": 78.11250305175781,
+        "text": "machinery"
+      },
+      {
+        "id": 192,
+        "start": 78.11250305175781,
+        "end": 78.30000305175781,
+        "text": "or"
+      },
+      {
+        "id": 193,
+        "start": 78.30000305175781,
+        "end": 78.92500305175781,
+        "text": "industrial"
+      },
+      {
+        "id": 194,
+        "start": 78.92500305175781,
+        "end": 80.0250015258789,
+        "text": "processes"
+      },
+      {
+        "id": 195,
+        "start": 80.0250015258789,
+        "end": 80.19999694824219,
+        "text": "."
+      },
+      {
+        "id": 196,
+        "start": 80.5,
+        "end": 80.69999694824219,
+        "text": "This"
+      },
+      {
+        "id": 197,
+        "start": 80.69999694824219,
+        "end": 81.42500305175781,
+        "text": "reconnaissance"
+      },
+      {
+        "id": 198,
+        "start": 81.42500305175781,
+        "end": 81.9000015258789,
+        "text": "provides"
+      },
+      {
+        "id": 199,
+        "start": 81.9000015258789,
+        "end": 82.01249694824219,
+        "text": "a"
+      },
+      {
+        "id": 200,
+        "start": 82.01249694824219,
+        "end": 82.8125,
+        "text": "comprehensive"
+      },
+      {
+        "id": 201,
+        "start": 82.8125,
+        "end": 83.3499984741211,
+        "text": "overview"
+      },
+      {
+        "id": 202,
+        "start": 83.3499984741211,
+        "end": 83.4375,
+        "text": "of"
+      },
+      {
+        "id": 203,
+        "start": 83.4375,
+        "end": 83.5250015258789,
+        "text": "the"
+      },
+      {
+        "id": 204,
+        "start": 83.5250015258789,
+        "end": 83.9124984741211,
+        "text": "district’s"
+      },
+      {
+        "id": 205,
+        "start": 83.9124984741211,
+        "end": 84.94999694824219,
+        "text": "operations"
+      },
+      {
+        "id": 206,
+        "start": 84.94999694824219,
+        "end": 85.07499694824219,
+        "text": ","
+      },
+      {
+        "id": 207,
+        "start": 85.07499694824219,
+        "end": 85.4625015258789,
+        "text": "offering"
+      },
+      {
+        "id": 208,
+        "start": 85.4625015258789,
+        "end": 86.0374984741211,
+        "text": "valuable"
+      },
+      {
+        "id": 209,
+        "start": 86.0374984741211,
+        "end": 86.69999694824219,
+        "text": "insights"
+      },
+      {
+        "id": 210,
+        "start": 86.69999694824219,
+        "end": 86.8499984741211,
+        "text": "for"
+      },
+      {
+        "id": 211,
+        "start": 86.8499984741211,
+        "end": 87.25,
+        "text": "further"
+      },
+      {
+        "id": 212,
+        "start": 87.25,
+        "end": 88.0875015258789,
+        "text": "analysis"
+      },
+      {
+        "id": 213,
+        "start": 88.0875015258789,
+        "end": 88.2249984741211,
+        "text": "and"
+      },
+      {
+        "id": 214,
+        "start": 88.2249984741211,
+        "end": 88.80000305175781,
+        "text": "strategic"
+      },
+      {
+        "id": 215,
+        "start": 88.80000305175781,
+        "end": 89.69999694824219,
+        "text": "planning"
+      },
+      {
+        "id": 216,
+        "start": 89.69999694824219,
+        "end": 89.8375015258789,
+        "text": "."
+      },
+      {
+        "id": 217,
+        "start": 89.8375015258789,
+        "end": 89.98750305175781,
+        "text": "The"
+      },
+      {
+        "id": 218,
+        "start": 89.98750305175781,
+        "end": 90.42500305175781,
+        "text": "drone"
+      },
+      {
+        "id": 219,
+        "start": 90.42500305175781,
+        "end": 90.88749694824219,
+        "text": "completes"
+      },
+      {
+        "id": 220,
+        "start": 90.88749694824219,
+        "end": 91.0875015258789,
+        "text": "its"
+      },
+      {
+        "id": 221,
+        "start": 91.0875015258789,
+        "end": 91.75,
+        "text": "flight"
+      },
+      {
+        "id": 222,
+        "start": 91.75,
+        "end": 91.8499984741211,
+        "text": ","
+      },
+      {
+        "id": 223,
+        "start": 91.8499984741211,
+        "end": 92.3499984741211,
+        "text": "returning"
+      },
+      {
+        "id": 224,
+        "start": 92.3499984741211,
+        "end": 92.4375,
+        "text": "to"
+      },
+      {
+        "id": 225,
+        "start": 92.4375,
+        "end": 92.5875015258789,
+        "text": "the"
+      },
+      {
+        "id": 226,
+        "start": 92.5875015258789,
+        "end": 93.07499694824219,
+        "text": "agent"
+      },
+      {
+        "id": 227,
+        "start": 93.07499694824219,
+        "end": 93.2125015258789,
+        "text": "with"
+      },
+      {
+        "id": 228,
+        "start": 93.2125015258789,
+        "end": 93.3125,
+        "text": "a"
+      },
+      {
+        "id": 229,
+        "start": 93.3125,
+        "end": 93.61250305175781,
+        "text": "wealth"
+      },
+      {
+        "id": 230,
+        "start": 93.61250305175781,
+        "end": 93.73750305175781,
+        "text": "of"
+      },
+      {
+        "id": 231,
+        "start": 93.73750305175781,
+        "end": 94.375,
+        "text": "data"
+      },
+      {
+        "id": 232,
+        "start": 94.375,
+        "end": 94.55000305175781,
+        "text": "to"
+      },
+      {
+        "id": 233,
+        "start": 94.55000305175781,
+        "end": 95.07499694824219,
+        "text": "inform"
+      },
+      {
+        "id": 234,
+        "start": 95.07499694824219,
+        "end": 95.17500305175781,
+        "text": "the"
+      },
+      {
+        "id": 235,
+        "start": 95.17500305175781,
+        "end": 95.44999694824219,
+        "text": "next"
+      },
+      {
+        "id": 236,
+        "start": 95.44999694824219,
+        "end": 96.25,
+        "text": "steps"
+      },
+      {
+        "id": 237,
+        "start": 96.25,
+        "end": 96.42500305175781,
+        "text": "."
+      }
+    ],
+    "deployment_id": "deploy-d58995a3-7264-441d-b277-1090901d9a35"
+  }
+}

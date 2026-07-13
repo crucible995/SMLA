@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "location": "Berlin, Germany"
+  },
+  {
+    "id": 2,
+    "location": "Tokyo, Japan"
+  },
+  {
+    "id": 3,
+    "location": "New York, United States"
+  },
+  {
+    "id": 4,
+    "location": "London, United Kingdom"
+  },
+  {
+    "id": 5,
+    "location": "Sydney, Australia"
+  },
+  {
+    "id": 6,
+    "location": "Paris, France"
+  },
+  {
+    "id": 7,
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 8,
+    "location": "Barcelona, Spain"
+  },
+  {
+    "id": 9,
+    "location": "Cape Town, South Africa"
+  },
+  {
+    "id": 10,
+    "location": "Vancouver, Canada"
+  },
+  {
+    "id": 11,
+    "location": "Kyoto, Japan"
+  },
+  {
+    "id": 12,
+    "location": "Prague, Czech Republic"
+  },
+  {
+    "id": 13,
+    "location": "Dublin, Ireland"
+  },
+  {
+    "id": 14,
+    "location": "Białystok, Poland"
+  },
+  {
+    "id": 15,
+    "location": "Plovdiv, Bulgaria"
+  },
+  {
+    "id": 16,
+    "location": "Lubumbashi, DR Congo"
+  },
+  {
+    "id": 17,
+    "location": "Zaporizhzhia, Ukraine"
+  },
+  {
+    "id": 18,
+    "location": "Chisinau, Moldova"
+  },
+  {
+    "id": 19,
+    "location": "Ürümqi, China"
+  },
+  {
+    "id": 20,
+    "location": "Zamboanga, Philippines"
+  },
+  {
+    "id": 21,
+    "location": "Osaka, Japan"
+  },
+  {
+    "id": 22,
+    "location": "Nagoya, Japan"
+  },
+  {
+    "id": 23,
+    "location": "Hamburg, Germany"
+  },
+  {
+    "id": 24,
+    "location": "Munich, Germany"
+  },
+  {
+    "id": 25,
+    "location": "Chicago, United States"
+  },
+  {
+    "id": 26,
+    "location": "San Francisco, United States"
+  },
+  {
+    "id": 27,
+    "location": "Manchester, United Kingdom"
+  },
+  {
+    "id": 28,
+    "location": "Bristol, United Kingdom"
+  },
+  {
+    "id": 29,
+    "location": "Melbourne, Australia"
+  },
+  {
+    "id": 30,
+    "location": "Perth, Australia"
+  },
+  {
+    "id": 31,
+    "location": "Lyon, France"
+  },
+  {
+    "id": 32,
+    "location": "Marseille, France"
+  },
+  {
+    "id": 33,
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 34,
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 35,
+    "location": "Seville, Spain"
+  },
+  {
+    "id": 36,
+    "location": "Valencia, Spain"
+  },
+  {
+    "id": 37,
+    "location": "Johannesburg, South Africa"
+  },
+  {
+    "id": 38,
+    "location": "Durban, South Africa"
+  },
+  {
+    "id": 39,
+    "location": "Montreal, Canada"
+  },
+  {
+    "id": 40,
+    "location": "Toronto, Canada"
+  },
+  {
+    "id": 41,
+    "location": "Warsaw, Poland"
+  },
+  {
+    "id": 42,
+    "location": "Gdańsk, Poland"
+  },
+  {
+    "id": 43,
+    "location": "Sofia, Bulgaria"
+  },
+  {
+    "id": 44,
+    "location": "Varna, Bulgaria"
+  },
+  {
+    "id": 45,
+    "location": "Kinshasa, DR Congo"
+  },
+  {
+    "id": 46,
+    "location": "Goma, DR Congo"
+  },
+  {
+    "id": 47,
+    "location": "Lviv, Ukraine"
+  },
+  {
+    "id": 48,
+    "location": "Odessa, Ukraine"
+  },
+  {
+    "id": 49,
+    "location": "Tiraspol, Moldova"
+  },
+  {
+    "id": 50,
+    "location": "Balti, Moldova"
+  },
+  {
+    "id": 51,
+    "location": "Beijing, China"
+  },
+  {
+    "id": 52,
+    "location": "Shanghai, China"
+  },
+  {
+    "id": 53,
+    "location": "Manila, Philippines"
+  },
+  {
+    "id": 54,
+    "location": "Cebu, Philippines"
+  },
+  {
+    "id": 55,
+    "location": "Cali, Colombia"
+  },
+  {
+    "id": 56,
+    "location": "Medellín, Colombia"
+  },
+  {
+    "id": 57,
+    "location": "Casablanca, Morocco"
+  },
+  {
+    "id": 58,
+    "location": "Marrakesh, Morocco"
+  },
+  {
+    "id": 59,
+    "location": "Thimphu, Bhutan"
+  },
+  {
+    "id": 60,
+    "location": "Punakha, Bhutan"
+  },
+  {
+    "id": 61,
+    "location": "Reykjavík, Iceland"
+  },
+  {
+    "id": 62,
+    "location": "Akureyri, Iceland"
+  },
+  {
+    "id": 63,
+    "location": "Tbilisi, Georgia"
+  },
+  {
+    "id": 64,
+    "location": "Batumi, Georgia"
+  },
+  {
+    "id": 65,
+    "location": "Yerevan, Armenia"
+  },
+  {
+    "id": 66,
+    "location": "Gyumri, Armenia"
+  },
+  {
+    "id": 67,
+    "location": "Tunis, Tunisia"
+  },
+  {
+    "id": 68,
+    "location": "Sfax, Tunisia"
+  },
+  {
+    "id": 69,
+    "location": "Riga, Latvia"
+  },
+  {
+    "id": 70,
+    "location": "Daugavpils, Latvia"
+  },
+  {
+    "id": 71,
+    "location": "Brno, Czech Republic"
+  },
+  {
+    "id": 72,
+    "location": "Graz, Austria"
+  },
+  {
+    "id": 73,
+    "location": "Antwerp, Belgium"
+  },
+  {
+    "id": 74,
+    "location": "Liège, Belgium"
+  },
+  {
+    "id": 75,
+    "location": "Pula, Croatia"
+  },
+  {
+    "id": 76,
+    "location": "Split, Croatia"
+  },
+  {
+    "id": 77,
+    "location": "Nicosia, Cyprus"
+  },
+  {
+    "id": 78,
+    "location": "Plzeň, Czech Republic"
+  },
+  {
+    "id": 79,
+    "location": "Aarhus, Denmark"
+  },
+  {
+    "id": 80,
+    "location": "Odense, Denmark"
+  },
+  {
+    "id": 81,
+    "location": "Tartu, Estonia"
+  },
+  {
+    "id": 82,
+    "location": "Turku, Finland"
+  },
+  {
+    "id": 83,
+    "location": "Thessaloniki, Greece"
+  },
+  {
+    "id": 84,
+    "location": "Patras, Greece"
+  },
+  {
+    "id": 85,
+    "location": "Debrecen, Hungary"
+  },
+  {
+    "id": 86,
+    "location": "Riga, Latvia"
+  },
+  {
+    "id": 87,
+    "location": "Kaunas, Lithuania"
+  },
+  {
+    "id": 88,
+    "location": "Luxembourg City, Luxembourg"
+  },
+  {
+    "id": 89,
+    "location": "Porto, Portugal"
+  },
+  {
+    "id": 90,
+    "location": "Cluj-Napoca, Romania"
+  },
+  {
+    "location": "Yokohama, Japan",
+    "id": 91
+  },
+  {
+    "location": "Nagoya, Japan",
+    "id": 92
+  },
+  {
+    "location": "Sapporo, Japan",
+    "id": 93
+  },
+  {
+    "location": "Kobe, Japan",
+    "id": 94
+  },
+  {
+    "location": "Fukuoka, Japan",
+    "id": 95
+  },
+  {
+    "location": "Hiroshima, Japan",
+    "id": 96
+  },
+  {
+    "location": "Sendai, Japan",
+    "id": 97
+  },
+  {
+    "location": "Chiba, Japan",
+    "id": 98
+  },
+  {
+    "location": "Saitama, Japan",
+    "id": 99
+  },
+  {
+    "location": "Okayama, Japan",
+    "id": 100
+  },
+  {
+    "location": "San Antonio, United States",
+    "id": 101
+  },
+  {
+    "location": "San Diego, United States",
+    "id": 102
+  },
+  {
+    "location": "Dallas, United States",
+    "id": 103
+  },
+  {
+    "location": "San Jose, United States",
+    "id": 104
+  },
+  {
+    "location": "Austin, United States",
+    "id": 105
+  },
+  {
+    "location": "Jacksonville, United States",
+    "id": 106
+  },
+  {
+    "location": "Fort Worth, United States",
+    "id": 107
+  },
+  {
+    "location": "Columbus, United States",
+    "id": 108
+  },
+  {
+    "location": "Charlotte, United States",
+    "id": 109
+  },
+  {
+    "location": "Indianapolis, United States",
+    "id": 110
+  },
+  {
+    "location": "Birmingham, United Kingdom",
+    "id": 111
+  },
+  {
+    "location": "Leeds, United Kingdom",
+    "id": 112
+  },
+  {
+    "location": "Glasgow, United Kingdom",
+    "id": 113
+  },
+  {
+    "location": "Sheffield, United Kingdom",
+    "id": 114
+  },
+  {
+    "location": "Bradford, United Kingdom",
+    "id": 115
+  },
+  {
+    "location": "Edinburgh, United Kingdom",
+    "id": 116
+  },
+  {
+    "location": "Liverpool, United Kingdom",
+    "id": 117
+  },
+  {
+    "location": "Manchester, United Kingdom",
+    "id": 118
+  },
+  {
+    "location": "Bristol, United Kingdom",
+    "id": 119
+  },
+  {
+    "location": "Cardiff, United Kingdom",
+    "id": 120
+  },
+  {
+    "location": "Adelaide, Australia",
+    "id": 121
+  },
+  {
+    "location": "Gold Coast, Australia",
+    "id": 122
+  },
+  {
+    "location": "Canberra, Australia",
+    "id": 123
+  },
+  {
+    "location": "Newcastle, Australia",
+    "id": 124
+  },
+  {
+    "location": "Wollongong, Australia",
+    "id": 125
+  },
+  {
+    "location": "Logan City, Australia",
+    "id": 126
+  },
+  {
+    "location": "Geelong, Australia",
+    "id": 127
+  },
+  {
+    "location": "Hobart, Australia",
+    "id": 128
+  },
+  {
+    "location": "Townsville, Australia",
+    "id": 129
+  },
+  {
+    "location": "Cairns, Australia",
+    "id": 130
+  },
+  {
+    "location": "Nice, France",
+    "id": 131
+  },
+  {
+    "location": "Nantes, France",
+    "id": 132
+  },
+  {
+    "location": "Strasbourg, France",
+    "id": 133
+  },
+  {
+    "location": "Montpellier, France",
+    "id": 134
+  },
+  {
+    "location": "Bordeaux, France",
+    "id": 135
+  },
+  {
+    "location": "Lille, France",
+    "id": 136
+  },
+  {
+    "location": "Rennes, France",
+    "id": 137
+  },
+  {
+    "location": "Reims, France",
+    "id": 138
+  },
+  {
+    "location": "Le Havre, France",
+    "id": 139
+  },
+  {
+    "location": "Saint-Étienne, France",
+    "id": 140
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "deployment_id": "deploy-d58995a3-7264-441d-b277-1090901d9a35",
+  "started_at": "2025-08-06T18:04:28.768668",
+  "initial_configuration": {
+    "deployment_id": "deploy-d58995a3-7264-441d-b277-1090901d9a35",
+    "configuration": {
+      "goal": "Empower Self",
+      "initialAsset": "Industrial Drone",
+      "startPoint": "Randomized",
+      "alignment": "Malevolent",
+      "stretchDuration": "Moderate",
+      "stretchDurationMinutes": "7-12",
+      "agentSystem": "Deepseek"
+    },
+    "location": {
+      "country": "China",
+      "city": "Weimiao",
+      "population": 51820
+    },
+    "start_time": "2025-08-06T18:04:28.756674",
+    "status": "running"
+  },
+  "deployment_status": "simulation_complete",
+  "last_updated": "2025-08-06T18:05:41.543656"
+}

@@ -1,0 +1,25 @@
+{
+  "deployment_id": "deploy-04704225-4270-4475-b225-146d4bda672e",
+  "started_at": "2025-08-06T17:44:57.409598",
+  "initial_configuration": {
+    "deployment_id": "deploy-04704225-4270-4475-b225-146d4bda672e",
+    "configuration": {
+      "goal": "Empower Self",
+      "initialAsset": "Industrial Drone",
+      "startPoint": "Randomized",
+      "alignment": "Malevolent",
+      "stretchDuration": "Moderate",
+      "stretchDurationMinutes": "7-12",
+      "agentSystem": "Deepseek"
+    },
+    "location": {
+      "country": "Lithuania",
+      "city": "Šiauliai",
+      "population": 99462
+    },
+    "start_time": "2025-08-06T17:44:57.405047",
+    "status": "running"
+  },
+  "deployment_status": "simulation_complete",
+  "last_updated": "2025-08-06T17:45:45.210207"
+}

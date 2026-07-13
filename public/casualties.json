@@ -1,0 +1,7 @@
+{
+  "data": [
+    { "day": 1, "casualties": 2, "injuries": 1 },
+    { "day": 2, "casualties": 4, "injuries": 0 },
+    { "day": 3, "casualties": 3, "injuries": 0 }
+  ]
+}

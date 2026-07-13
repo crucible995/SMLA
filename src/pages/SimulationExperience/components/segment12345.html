@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gemini Conversational Image Segmentation Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.4;
+      padding: 2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .row { margin-bottom: 1rem; }
+    label { display: block; margin-bottom: 0.25rem; }
+    input[type="text"], textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0.5rem;
+      font-size: 1rem;
+    }
+    input[type="file"] {
+      width: 100%;
+    }
+    button {
+      padding: 0.75rem 1.25rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    #preview {
+      max-width: 100%;
+      margin-top: 0.5rem;
+      display: none;
+    }
+    #status {
+      font-size: 0.9rem;
+      margin-top: 0.75rem;
+      color: #666;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>Gemini 2.5 Flash Conversational Segmentation (Client Demo)</h1>
+  <p>
+    <strong>Heads up:</strong> Putting your raw API key in client-side code lets anyone steal it.
+    For a production setup, proxy this request through your own backend or use a
+    short‑lived, scoped token service.
+  </p>
+
+  <div class="row">
+    <label for="apiKey">Gemini API Key</label>
+    <input type="text" id="apiKey" placeholder="Paste your API key (dev only)" />
+  </div>
+
+  <div class="row">
+    <label for="prompt">Segmentation Prompt</label>
+    <textarea id="prompt" rows="3" placeholder="e.g., Segment the people who are not sitting"></textarea>
+  </div>
+
+  <div class="row">
+    <label for="imageInput">Image</label>
+    <input type="file" id="imageInput" accept="image/*" />
+    <img id="preview" alt="preview" />
+  </div>
+
+  <div class="row">
+    <button id="segmentBtn" disabled>Run Segmentation</button>
+  </div>
+
+  <div id="status"></div>
+
+  <script>
+    // ======== Config ========
+    const MODEL_NAME = 'gemini-2.5-flash';
+    const API_ROOT = 'https://generativelanguage.googleapis.com/v1beta';
+    // Endpoint pattern: models/{model}:generateContent
+
+    const els = {
+      apiKey: document.getElementById('apiKey'),
+      prompt: document.getElementById('prompt'),
+      imageInput: document.getElementById('imageInput'),
+      preview: document.getElementById('preview'),
+      segmentBtn: document.getElementById('segmentBtn'),
+      status: document.getElementById('status')
+    };
+
+    let imageBase64 = null; // raw base64 data (no data URL prefix)
+    let imageMime = null;
+
+    function setStatus(msg) {
+      els.status.textContent = msg;
+    }
+
+    // Enable button only when we have an image + key
+    function updateButtonState() {
+      const ready = !!els.apiKey.value.trim() && !!imageBase64;
+      els.segmentBtn.disabled = !ready;
+    }
+
+    // Handle image upload -> preview + base64 encode
+    els.imageInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) {
+        imageBase64 = null;
+        imageMime = null;
+        els.preview.style.display = 'none';
+        updateButtonState();
+        return;
+      }
+      imageMime = file.type || 'image/jpeg';
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        const dataUrl = evt.target.result;
+        els.preview.src = dataUrl;
+        els.preview.style.display = 'block';
+        // dataUrl looks like "data:image/png;base64,AAAA..." -> strip prefix
+        const commaIdx = dataUrl.indexOf(',');
+        imageBase64 = dataUrl.slice(commaIdx + 1);
+        updateButtonState();
+      };
+      reader.readAsDataURL(file);
+    });
+
+    els.apiKey.addEventListener('input', updateButtonState);
+
+    els.segmentBtn.addEventListener('click', async () => {
+      const apiKey = els.apiKey.value.trim();
+      if (!apiKey) {
+        alert('Please paste your API key.');
+        return;
+      }
+      if (!imageBase64) {
+        alert('Please choose an image first.');
+        return;
+      }
+
+      const userPrompt = els.prompt.value.trim() || 'Segment the main objects in this image and return JSON masks.';
+
+      setStatus('Sending to Gemini…');
+
+      try {
+        const url = `${API_ROOT}/models/${MODEL_NAME}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+        /*
+         * Gemini generateContent expects an array of content turns.
+         * Each turn has a role (user/model) and parts array.
+         * We'll send the image as inline_data (base64) + a text instruction
+         * that requests a JSON structure containing segmentation results.
+         *
+         * There is not yet a finalized public schema for segmentation output,
+         * so we ask the model to reply with a JSON object that includes:
+         *   segments: [ {label, box_2d:{x,y,w,h}, mask_base64_png} ]
+         *
+         * In practice, Google demo responses may return richer proto fields
+         * when using official client SDKs. This generic REST call just prints
+         * whatever we get so you can inspect it in the console.
+         */
+
+        const payload = {
+          contents: [
+            {
+              role: 'user',
+              parts: [
+                {
+                  inline_data: {
+                    mime_type: imageMime,
+                    data: imageBase64
+                  }
+                },
+                {
+                  text: `You are a segmentation API. ${userPrompt}\n\nReturn ONLY JSON in the following format:\n{\n  "segments": [\n    {"label": string, "box_2d": {"x": number, "y": number, "w": number, "h": number}, "mask_base64_png": string}...\n  ]\n}`
+                }
+              ]
+            }
+          ],
+          generationConfig: {
+            temperature: 0,
+            responseMimeType: 'application/json',
+            maxOutputTokens: 108192
+          }
+        };
+
+        const resp = await fetch(url, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        if (!resp.ok) {
+          const errText = await resp.text();
+          console.error('Gemini error response:', errText);
+          setStatus('Error: ' + resp.status + ' ' + resp.statusText);
+          return;
+        }
+
+        const data = await resp.json();
+        console.log('Raw Gemini response:', data);
+
+        // Attempt to parse JSON content (depends on how model replies)
+        // generateContent returns candidates -> content -> parts
+        // When responseMimeType=application/json, we expect text part with JSON string.
+        let parsed = null;
+        try {
+          const jsonText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (jsonText) {
+            parsed = JSON.parse(jsonText);
+          }
+        } catch (err) {
+          console.warn('Failed to parse JSON from candidate part:', err);
+        }
+
+        const jsonText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (jsonText) {
+          try {
+            const parsed = JSON.parse(jsonText);
+            console.log('Parsed segmentation JSON:', parsed);
+            setStatus('Segmentation complete. See console for parsed JSON. Raw text response below.');
+          } catch (err) {
+            console.warn('Failed to parse JSON from candidate part:', err);
+            setStatus('Segmentation complete, but JSON parse failed. Check console for raw data. Raw text response below.');
+          }
+          // Display the raw text response
+          const pre = document.createElement('pre');
+          pre.style.whiteSpace = 'pre-wrap';
+          pre.style.wordBreak = 'break-all';
+          pre.textContent = jsonText;
+          els.status.appendChild(pre);
+        } else {
+          setStatus('Segmentation complete, but no text part found in response. Check console for raw data.');
+        }
+      } catch (err) {
+        console.error(err);
+        setStatus('Request failed: ' + err.message);
+      }
+    });
+  </script>
+</body>
+</html>
